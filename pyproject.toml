@@ -1,0 +1,4 @@
+[project]
+name = "kebox"
+version = "0.1.0"
+description = "Key confuse checks for JSON Web Tokens (python, single file, no dependencies)"
